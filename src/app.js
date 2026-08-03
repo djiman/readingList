@@ -118,7 +118,7 @@ function createApp(overrides = {}) {
           defaultSrc: ["'self'"],
           connectSrc: ["'self'"],
           imgSrc: ["'self'", 'data:'],
-          mediaSrc: ["'self'", 'https:', 'data:', 'blob:'],
+          mediaSrc: ["'self'", 'https:', 'http:', 'data:', 'blob:'],
           scriptSrc: ["'self'"],
           styleSrc: ["'self'"],
         },
