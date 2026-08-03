@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Portail captif wifi</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="portal-shell">
+      <section class="hero">
+        <p class="eyebrow" id="network-name">Wifi invite</p>
+        <h1 id="portal-title">Regardez la video pour acceder au wifi</h1>
+        <p>
+          Pour continuer vers Internet, visionnez la video jusqu a la fin. Le bouton
+          d acces sera active automatiquement apres validation.
+        </p>
+      </section>
+
+      <section class="card video-card" aria-labelledby="video-title">
+        <div class="video-frame">
+          <video id="portal-video" controls playsinline preload="metadata">
+            Votre navigateur ne prend pas en charge la lecture video HTML5.
+          </video>
+        </div>
+
+        <div class="progress-panel">
+          <div>
+            <h2 id="video-title">Video obligatoire</h2>
+            <p id="video-status">Chargez puis regardez la video jusqu a la fin.</p>
+          </div>
+          <div class="progress-bar" aria-hidden="true">
+            <span id="watch-progress"></span>
+          </div>
+        </div>
+
+        <button id="continue-button" class="primary-button" type="button" disabled>
+          Acceder au reseau
+        </button>
+
+        <p id="form-message" class="message" role="status" aria-live="polite"></p>
+      </section>
+
+      <aside class="card note">
+        <h2>Note administrateur</h2>
+        <p>
+          Ce portail valide le visionnage et peut appeler un webhook pour autoriser
+          l adresse IP du client sur votre controleur wifi ou pare-feu.
+        </p>
+      </aside>
+    </main>
+
+    <script src="/portal.js" defer></script>
+  </body>
+</html>
